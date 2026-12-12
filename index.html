@@ -242,8 +242,14 @@
     // === Кнопка "Показать ранний опыт" ===
     let moreButton = document.getElementById('moreBtn');
 
-    function toggleOldJob() {
+      function toggleOldJob() {
       oldJob.classList.toggle('hidden');
+
+      if (oldJob.classList.contains('hidden')) {
+        moreButton.textContent = 'Показать ранний опыт';
+      } else {
+        moreButton.textContent = 'Скрыть';
+      }
     }
 
     moreButton.addEventListener('click', toggleOldJob);
