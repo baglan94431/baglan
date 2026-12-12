@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бағлан Байшығар — Product Manager</title>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- CSS: здесь мы говорим, КАК всё выглядит -->
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Schibsted Grotesk', Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.55;
+      color: #111;
+      background: #fff;
+    }
+
+    /* Общая ширина контента */
+    .wrap { max-width: 960px; margin: 0 auto; }
+
+    /* Верхний синий блок */
+    .hero {
+      background: #2b59ff;
+      color: #fff;
+      padding: 64px 24px 72px;
+    }
+    .hero .role { font-size: 15px; font-weight: 600; margin: 0 0 12px; opacity: 0.85; }
+    .hero h1 { font-size: 48px; line-height: 1.05; margin: 0 0 16px; }
+    .hero p  { font-size: 20px; margin: 0 0 28px; max-width: 640px; }
+
+    /* Кнопки */
+    .btn {
+      display: inline-block;
+      padding: 14px 22px;
+      margin: 0 8px 8px 0;
+      border-radius: 10px;
+      background: #111;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn.light { background: #fff; color: #2b59ff; }
+
+    /* Секции */
+    section { padding: 56px 24px; }
+    section h2 { font-size: 32px; margin: 0 0 24px; }
+    .gray { background: #f3f5ff; }
+
+    /* Цифры результатов */
+    .numbers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .number { border-top: 4px solid #2b59ff; padding-top: 12px; }
+    .number b { display: block; font-size: 40px; line-height: 1.1; color: #2b59ff; }
+
+    /* Опыт работы */
+    .job { padding: 24px 0; border-bottom: 1px solid #dde2f5; }
+    .job:last-child { border-bottom: 0; }
+    .job h3 { margin: 0; font-size: 22px; }
+    .job .when { color: #555; margin: 4px 0 12px; }
+    .job ul { margin: 0; padding-left: 20px; }
+    .job li { margin-bottom: 6px; }
+
+    /* Навыки — "таблетки" */
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .tag { background: #e6ebff; color: #1a3bb8; padding: 6px 14px; border-radius: 99px; font-size: 15px; }
+
+    footer { padding: 24px; text-align: center; color: #666; font-size: 14px; }
+  </style>
+</head>
+
+<!-- HTML: здесь мы говорим, ЧТО есть на странице -->
+<body>
+
+  <!-- 1. Шапка -->
+  <header class="hero">
+    <div class="wrap">
+      <p class="role">Product Manager · Product Owner · B2B</p>
+      <h1>Бағлан Байшығар</h1>
+      <p>Запускаю и развиваю B2B-платформы. Вырастил ODEPT в Банке ЦентрКредит с 1 до 42 заказчиков, включая агрегатор закупок с ИИ-подборщиком. Астана, открыт к удалёнке.</p>
+      <a class="btn" href="mailto:baglan.baishygar@gmail.com">baglan.baishygar@gmail.com</a>
+      <!-- Замени username на свой ник в Telegram -->
+      <a class="btn light" href="https://t.me/baga94431">Написать в Telegram</a>
+    </div>
+  </header>
+
+  <!-- 2. Цифры -->
+  <section>
+    <div class="wrap">
+      <h2>Результаты ODEPT</h2>
+      <div class="numbers">
+        <div class="number"><b>1 → 42</b>заказчика на платформе</div>
+        <div class="number"><b>3 000+</b>поставщиков (было ~300)</div>
+        <div class="number"><b>100 млрд ₸+</b>закупок за два года</div>
+        <div class="number"><b>4 млрд ₸+</b>экономии заказчиков</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Опыт -->
+  <section class="gray">
+    <div class="wrap">
+      <h2>Опыт</h2>
+
+      <div class="job">
+        <h3>Product Owner · Банк ЦентрКредит</h3>
+        <p class="when">04.2023 — сейчас · ODEPT: B2B-закупки, аналитика, агрегатор с ИИ</p>
+        <ul>
+          <li>Развивал три направления: торговую площадку, аналитику рынка закупок и агрегатор с ИИ-подборщиком.</li>
+          <li>Собирал обратную связь заказчиков и поставщиков, приоритизировал roadmap и backlog.</li>
+          <li>Каждый месяц отслеживал метрики: заказчики, поставщики, процедуры, GMV, участники закупки.</li>
+          <li>Участвовал в API-интеграциях с внешними площадками, финмодели и unit economics.</li>
+          <li>12 прямых подчинённых в команде из 40 человек.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Директор по развитию · ARTA Astana</h3>
+        <p class="when">02.2021 — 03.2023</p>
+        <ul>
+          <li>Развивал направление корпоративных и государственных IT-решений.</li>
+          <li>Внедрения для «Правительства для граждан» и цифровизация госуслуг для КТРМ.</li>
+          <li>Заключил договоры на 400 млн ₸ за 2022 год.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Бизнес-аналитик · НПП РК «Атамекен»</h3>
+        <p class="when">01.2020 — 12.2020</p>
+        <ul>
+          <li>Собирал требования, писал спецификации, ставил задачи IT-командам.</li>
+          <li>Участвовал во внедрении CRM и запуске G4B «Правительство для бизнеса».</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Раньше · 2015–2019</h3>
+        <p class="when">Национальные информационные технологии, Центр исследований развития предпринимательства</p>
+        <ul>
+          <li>Процессы контакт-центра 1414, eGov и eLicense, сопровождение IT-проектов.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Навыки -->
+  <section>
+    <div class="wrap">
+      <h2>Навыки</h2>
+      <div class="tags">
+        <span class="tag">Product Roadmap</span>
+        <span class="tag">Backlog Prioritization</span>
+        <span class="tag">Product Discovery</span>
+        <span class="tag">CustDev</span>
+        <span class="tag">KPI Tracking</span>
+        <span class="tag">B2B / Enterprise</span>
+        <span class="tag">API-интеграции</span>
+        <span class="tag">Unit Economics</span>
+        <span class="tag">Stakeholder Management</span>
+      </div>
+
+      <h2>Инструменты</h2>
+      <div class="tags">
+        <span class="tag">Jira</span>
+        <span class="tag">Confluence</span>
+        <span class="tag">Figma</span>
+        <span class="tag">Miro</span>
+        <span class="tag">Excel</span>
+        <span class="tag">BPMN / UML</span>
+        <span class="tag">Agile / Scrum</span>
+        <span class="tag">RICE · MoSCoW · JTBD</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Образование и языки -->
+  <section class="gray">
+    <div class="wrap">
+      <h2>Образование</h2>
+      <p>Бакалавр «Информационные системы», Региональный социально-инновационный университет.<br>
+      Курсы: Becoming a Systems Analyst (2023), IT Business Analyst Foundation (2022).</p>
+      <p><b>Языки:</b> казахский и русский — свободно, английский — B1.</p>
+    </div>
+  </section>
+
+  <footer>© 2026 Бағлан Байшығар</footer>
+
+</body>
+</html>
