@@ -177,22 +177,24 @@
         </ul>
       </div>
 
-      <div class="job">
-        <h3>Бизнес-аналитик · НПП РК «Атамекен»</h3>
-        <p class="when">01.2020 — 12.2020</p>
-        <ul>
-          <li>Собирал требования, писал спецификации, ставил задачи IT-командам.</li>
-          <li>Участвовал во внедрении CRM и запуске G4B «Правительство для бизнеса».</li>
-        </ul>
-      </div>
-
       <button class="more-btn" id="moreBtn">Показать ранний опыт</button>
-      <div class="job hidden" id="oldJob">
-        <h3>Раньше · 2015–2019</h3>
-        <p class="when">Национальные информационные технологии, Центр исследований развития предпринимательства</p>
-        <ul>
-          <li>Процессы контакт-центра 1414, eGov и eLicense, сопровождение IT-проектов.</li>
-        </ul>
+      <div class="hidden" id="oldJobs">
+        <div class="job">
+          <h3>Бизнес-аналитик · НПП РК «Атамекен»</h3>
+          <p class="when">01.2020 — 12.2020</p>
+          <ul>
+            <li>Собирал требования, писал спецификации, ставил задачи IT-командам.</li>
+            <li>Участвовал во внедрении CRM и запуске G4B «Правительство для бизнеса».</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Раньше · 2015–2019</h3>
+          <p class="when">Национальные информационные технологии, Центр исследований развития предпринимательства</p>
+          <ul>
+            <li>Процессы контакт-центра 1414, eGov и eLicense, сопровождение IT-проектов.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -279,11 +281,12 @@
 
     // === Кнопка "Показать ранний опыт" ===
     let moreButton = document.getElementById('moreBtn');
+    let oldJobs = document.getElementById('oldJobs');
 
-      function toggleOldJob() {
-      oldJob.classList.toggle('hidden');
+    function toggleOldJob() {
+      oldJobs.classList.toggle('hidden');
 
-      if (oldJob.classList.contains('hidden')) {
+      if (oldJobs.classList.contains('hidden')) {
         moreButton.textContent = 'Показать ранний опыт';
       } else {
         moreButton.textContent = 'Скрыть';
